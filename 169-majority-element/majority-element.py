@@ -4,15 +4,15 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        can=0
-        c=0
+        candidate=0
+        count=0
         for i in range(len(nums)):
-            if(c==0):
-                can=nums[i]
-                c+=1
-            elif(can==nums[i]):
-                c+=1
+            if(count==0):
+                candidate=nums[i]
+            if(nums[i]==candidate):
+                count+=1
             else:
-                c-=1
-        return can
+                count-=1
+        return candidate
+        
         
