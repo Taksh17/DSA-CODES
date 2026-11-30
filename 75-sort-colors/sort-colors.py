@@ -7,10 +7,10 @@ class Solution(object):
         zc=0
         oc=0
         tc=0
-        for i in nums:
-            if i==0:
+        for i in range(len(nums)):
+            if(nums[i]==0):
                 zc+=1
-            elif i==1:
+            elif(nums[i]==1):
                 oc+=1
             else:
                 tc+=1
@@ -24,3 +24,4 @@ class Solution(object):
         while(tc>0):
             nums.append(2)
             tc-=1
+        
