@@ -13,8 +13,12 @@ class Solution(object):
             else:
                 d1[s[i]]=1
         for i in range(len(t)):
-            if(t[i])in d2:
+            if(t[i]) in d2:
                 d2[t[i]]+=1
             else:
                 d2[t[i]]=1
-        return d1==d2
+        if(d1==d2):
+            return True
+        else:
+            return False
+        
