@@ -21,5 +21,4 @@ class Solution(object):
                 num-=values[i]
         return ans
 
-
         
