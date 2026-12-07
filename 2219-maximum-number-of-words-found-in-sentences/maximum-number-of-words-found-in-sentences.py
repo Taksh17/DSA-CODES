@@ -4,11 +4,10 @@ class Solution(object):
         :type sentences: List[str]
         :rtype: int
         """
-        maxi=0
+        ans=0
         for i in range(len(sentences)):
             v=len(sentences[i].split())
-            if(v>maxi):
-                maxi=v
-        return maxi
-
+            if(v>ans):
+                ans=v
+        return ans
         
