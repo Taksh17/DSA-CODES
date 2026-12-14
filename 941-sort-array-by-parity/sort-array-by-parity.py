@@ -4,16 +4,19 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        l=0
-        r=len(nums)-1
-        while(l<=r):
-            if(nums[l]%2==0 and nums[r]%2==0):
-                l+=1
-            elif(nums[l]%2!=0 and nums[r]%2==0):
-                nums[l],nums[r]=nums[r],nums[l]
-                l+=1
-                r-=1
+        i=0
+        j=len(nums)-1
+        while(i<j):
+            if(nums[i]%2==0 and nums[j]%2==0):
+                i+=1
+            elif(nums[i]%2==0 and nums[j]%2!=0):
+                j-=1
+            elif(nums[i]%2!=0 and nums[j]%2!=0):
+                j-=1
             else:
-                r-=1
+                nums[i],nums[j]=nums[j],nums[i]
+                i+=1
+                j-=1
         return nums
+
         
