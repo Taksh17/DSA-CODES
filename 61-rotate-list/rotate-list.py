@@ -12,8 +12,8 @@ class Solution(object):
         """
         if head is None or head.next is None:
             return head
-        count=0
         curr=head
+        count=0
         while(curr is not None):
             count+=1
             curr=curr.next
@@ -28,5 +28,4 @@ class Solution(object):
         newhead=curr.next
         curr.next=None
         return newhead
-
         
