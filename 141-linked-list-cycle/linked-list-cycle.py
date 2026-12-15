@@ -13,8 +13,9 @@ class Solution(object):
         slow=head
         fast=head
         while(fast is not None and fast.next is not None):
-            fast=fast.next.next
             slow=slow.next
-            if(slow==fast):
+            fast=fast.next.next
+            if(fast==slow):
                 return True
         return False
+        
