@@ -7,15 +7,17 @@ class Solution(object):
         """
         nums.reverse()
         k=k%len(nums)
-        l=0
-        m=k-1
-        while(l<m):
-            nums[l],nums[m]=nums[m],nums[l]
-            l+=1
-            m-=1     
+        i=0
+        j=k-1
+        while(i<j):
+            nums[i],nums[j]=nums[j],nums[i]
+            i+=1
+            j-=1
         p=k
         q=len(nums)-1
         while(p<q):
             nums[p],nums[q]=nums[q],nums[p]
             p+=1
             q-=1
+
+        
