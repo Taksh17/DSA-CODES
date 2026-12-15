@@ -12,13 +12,13 @@ class Solution(object):
         """
         dummy=ListNode(0)
         dummy.next=head
-        slow=dummy
         fast=dummy
         for i in range(n):
             fast=fast.next
+        slow=dummy
         while(fast is not None and fast.next is not None):
-            fast=fast.next
             slow=slow.next
+            fast=fast.next
         slow.next=slow.next.next
         return dummy.next
 
