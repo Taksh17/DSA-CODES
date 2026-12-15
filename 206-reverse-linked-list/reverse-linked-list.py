@@ -16,4 +16,5 @@ class Solution(object):
             curr.next=prev
             prev=curr
             curr=nxt
-        return prev        
+        return prev
+        
