@@ -12,24 +12,24 @@ class Solution(object):
         """
         dummy=ListNode(0)
         curr=dummy
-        i=list1
-        j=list2
-        while(i is not None and j is not None):
-            if(i.val<=j.val):
-                curr.next=i
-                i=i.next
+        l1=list1
+        l2=list2
+        while(l1 is not None and l2 is not None):
+            if(l1.val<=l2.val):
+                curr.next=l1
+                l1=l1.next
                 curr=curr.next
             else:
-                curr.next=j
-                j=j.next
+                curr.next=l2
+                l2=l2.next
                 curr=curr.next
-        while(i is not None):
-            curr.next=i
-            i=i.next
+        while(l1 is not None):
+            curr.next=l1
+            l1=l1.next
             curr=curr.next
-        while(j is not None):
-            curr.next=j
-            j=j.next
+        while(l2 is not None):
+            curr.next=l2
+            l2=l2.next
             curr=curr.next
         return dummy.next
         
