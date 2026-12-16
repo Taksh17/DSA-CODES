@@ -10,25 +10,29 @@ class Solution(object):
         cb=0
         ce=0
         for i in range(len(nums)):
-            if(nums[i]<pivot):
-                cs+=1
-            elif(nums[i]>pivot):
+            if(nums[i]>pivot):
                 cb+=1
+            elif(nums[i]<pivot):
+                cs+=1
             else:
                 ce+=1
         l=0
         for i in range(len(nums)):
-            if(nums[i]<pivot):
+            if (nums[i]<pivot):
                 ans[l]=nums[i]
+                cs-=1
                 l+=1
         p=l
-        while(ce>0):
-            ans[p]=pivot
-            ce-=1
-            p+=1
-        r=p
         for i in range(len(nums)):
-            if(nums[i]>pivot):
+            if(pivot==nums[i]):
                 ans[p]=nums[i]
+                ce-=1
                 p+=1
-        return ans        
+        q=p
+        for i in range(len(nums)):
+            if(pivot<nums[i]):
+                ans[q]=nums[i]
+                cb-=1
+                q+=1
+        return ans
+        
