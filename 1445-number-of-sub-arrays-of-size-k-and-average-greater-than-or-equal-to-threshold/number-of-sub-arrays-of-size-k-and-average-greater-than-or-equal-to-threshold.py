@@ -6,24 +6,24 @@ class Solution(object):
         :type threshold: int
         :rtype: int
         """
-        currsum=0
+        average=0
         count=0
+        sum=0
         for i in range(k):
-            currsum+=arr[i]
-        avg=currsum//k
-        if(avg>=threshold):
+            sum+=arr[i]
+        average=sum//k
+        if(average>=threshold):
             count+=1
-        l=0
-        r=k
-        while(r<len(arr)):
-            currsum-=arr[l]
-            l+=1
-            currsum+=arr[r]
-            r+=1
-            average=currsum//k
-            if(average>=threshold):
+        i=0
+        j=k
+        while(j<len(arr)):
+            sum-=arr[i]
+            i+=1
+            sum+=arr[j]
+            j+=1
+            average=sum//k
+            if average>=threshold:
                 count+=1
         return count
 
-        
         
