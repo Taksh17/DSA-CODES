@@ -5,20 +5,22 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
+        minop=float("inf")
         opcount=0
-        minop=float('inf')
         for i in range(k):
-            if(blocks[i]=='W'):
+            if blocks[i]=="W":
                 opcount+=1
         minop=min(minop,opcount)
-        l=0
-        r=k
-        while(r<len(blocks)):
-            if(blocks[l]=='W'):
+        i=0
+        j=k
+        while(j<len(blocks)):
+            if blocks[i]=="W":
                 opcount-=1
-            l+=1
-            if(blocks[r]=='W'):
+            i+=1
+            if blocks[j]=="W":
                 opcount+=1
-            r+=1
+            j+=1
             minop=min(minop,opcount)
-        return minop       
+        return minop
+
+        
