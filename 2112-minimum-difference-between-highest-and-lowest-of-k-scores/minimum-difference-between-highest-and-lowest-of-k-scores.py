@@ -8,13 +8,12 @@ class Solution(object):
         nums.sort()
         s=0
         f=k-1
-        sub=0
-        ans=float('inf')
+        minsum=float('inf')
         while(f<len(nums)):
             sub=nums[f]-nums[s]
-            ans=min(ans,sub)
-            s+=1
+            minsum=min(minsum,sub)
             f+=1
-        return ans
+            s+=1
+        return minsum
 
         
