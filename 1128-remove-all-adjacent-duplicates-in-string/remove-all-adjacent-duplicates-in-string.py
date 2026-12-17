@@ -17,5 +17,4 @@ class Solution(object):
                     stack.append(s[i])
             i+=1
         return "".join(stack)
-
         
