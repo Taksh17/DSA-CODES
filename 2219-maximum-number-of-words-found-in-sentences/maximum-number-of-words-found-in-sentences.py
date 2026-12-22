@@ -7,7 +7,7 @@ class Solution(object):
         ans=0
         for i in range(len(sentences)):
             v=len(sentences[i].split())
-            if(v>ans):
+            if v>ans:
                 ans=v
         return ans
         
