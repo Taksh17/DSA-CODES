@@ -6,18 +6,16 @@ class Solution(object):
         :rtype: List[int]
         """
         stack=[]
-        d={}
         ans=[]
+        d={}
         for i in range(len(nums2)):
             while stack and stack[-1]<nums2[i]:
-                top1=stack.pop()
-                d[top1]=nums2[i]
+                top=stack.pop()
+                d[top]=nums2[i]
             stack.append(nums2[i])
         while stack:
             top=stack.pop()
             d[top]=-1
         for i in range(len(nums1)):
             ans.append(d[nums1[i]])
-        return ans
-
-        
+        return ans        
