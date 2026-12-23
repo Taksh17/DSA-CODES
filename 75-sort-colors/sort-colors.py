@@ -8,20 +8,25 @@ class Solution(object):
         oc=0
         tc=0
         for i in range(len(nums)):
-            if(nums[i]==0):
+            if nums[i]==0:
                 zc+=1
-            elif(nums[i]==1):
+            elif nums[i]==1:
                 oc+=1
             else:
                 tc+=1
-        del nums[:]
-        while(zc>0):
-            nums.append(0)
+        i=0
+        while zc>0:
+            nums[i]=0
             zc-=1
-        while(oc>0):
-            nums.append(1)
+            i+=1
+        while oc>0:
+            nums[i]=1
+            i+=1
             oc-=1
-        while(tc>0):
-            nums.append(2)
+        while tc>0:
+            nums[i]=2
+            i+=1
             tc-=1
+        
+
         
