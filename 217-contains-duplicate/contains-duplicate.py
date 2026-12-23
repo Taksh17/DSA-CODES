@@ -4,11 +4,11 @@ class Solution(object):
         :type nums: List[int]
         :rtype: bool
         """
-        s=set()
+        a=set()
         for i in range(len(nums)):
-            if(nums[i])  in s:
+            if nums[i] in a:
                 return True
             else:
-                s.add(nums[i])
+                a.add(nums[i])
         return False
         
