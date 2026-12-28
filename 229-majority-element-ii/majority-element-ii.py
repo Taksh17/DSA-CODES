@@ -4,17 +4,16 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        d1={}
-        ans=[]
+        d={}
         for i in range(len(nums)):
-            if nums[i] in d1:
-                d1[nums[i]]+=1
+            if nums[i] in d:
+                d[nums[i]]+=1
             else:
-                d1[nums[i]]=1
-        t=len(nums)//3
-        for key,values in d1.items():
-            if values>t:
+                d[nums[i]]=1
+        ans=[]
+        b=len(nums)//3
+        for key,value in d.items():
+            if value>b:
                 ans.append(key)
         return ans
-
         
