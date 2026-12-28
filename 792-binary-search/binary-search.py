@@ -11,8 +11,9 @@ class Solution(object):
             m=s+(e-s)//2
             if(nums[m]==target):
                 return m
-            elif(nums[m]>target):
+            elif nums[m]>target:
                 e=m-1
             else:
                 s=m+1
-        return -1        
+        return -1
+        
