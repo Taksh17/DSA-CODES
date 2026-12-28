@@ -4,11 +4,10 @@ class Solution(object):
         :type x: int
         :rtype: int
         """
-        if(x<=1):
+        if x<=1:
             return x
-        s=1
+        s=0
         e=x//2
-        ans=0
         while(s<=e):
             m=s+(e-s)//2
             if(m*m==x):
