@@ -10,14 +10,14 @@ class Solution(object):
         ans=0
         while(s<=e):
             m=s+(e-s)//2
-            total=0
+            final=0
             for i in range(len(piles)):
-                if(piles[i]%m==0):
-                    total+=piles[i]//m
+                if piles[i]%m!=0:
+                    final+=piles[i]//m+1
                 else:
-                    total+=piles[i]//m+1
-            if(total>h):
-               s=m+1
+                    final+=piles[i]//m
+            if(final>h):
+                s=m+1
             else:
                 ans=m
                 e=m-1
