@@ -7,8 +7,9 @@ class Solution(object):
         """
         d={}
         for i in range(len(nums)):
-            v=target-nums[i]
-            if v in d:
-                return [i,d[v]]
+            val=target-nums[i]
+            if val in d:
+                return [i,d[val]]
             else:
                 d[nums[i]]=i
+        
