@@ -6,10 +6,10 @@ class Solution(object):
         """
         d={}
         for i in range(len(strs)):
-            v=sorted(strs[i])
-            p="".join(v)
-            if(p) in d:
-                d[p].append(strs[i])
+            v="".join(sorted(strs[i]))
+            if v in d:
+                d[v].append(strs[i])                
             else:
-                d[p]=[strs[i]]  
-        return d.values()     
+                d[v]=[strs[i]]
+        return list(d.values())
+        
