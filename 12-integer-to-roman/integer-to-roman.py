@@ -16,7 +16,7 @@ class Solution(object):
         ]
         ans=""
         for i in range(len(values)):
-            while(num>=values[i]):
+            while num>=values[i]:
                 ans+=symbols[i]
                 num-=values[i]
         return ans
