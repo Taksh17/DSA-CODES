@@ -7,20 +7,22 @@ class Solution(object):
         """
         s=max(weights)
         e=sum(weights)
-        while(s<e):
+        ans=0
+        while(s<=e):
             m=s+(e-s)//2
             total=0
-            d=1
+            dc=1
             for i in range(len(weights)):
-                if(total+weights[i]>m):
-                    d+=1
+                if(weights[i]+total>m):
+                    dc+=1
                     total=weights[i]
                 else:
                     total+=weights[i]
-            if(d>days):
+            if(dc>days):
                 s=m+1
             else:
-                e=m
-        return e
+                ans=m
+                e=m-1
+        return ans
 
         
