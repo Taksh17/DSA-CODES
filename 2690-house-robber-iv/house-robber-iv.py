@@ -5,13 +5,13 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
-        s=1
+        s=0
         e=max(nums)
         ans=0
-        while(s<=e):
+        while(s<e):
             m=s+(e-s)//2
-            total=0
             i=0
+            total=0
             while(i<len(nums)):
                 if(nums[i]<=m):
                     total+=1
@@ -19,10 +19,9 @@ class Solution(object):
                 else:
                     i+=1
             if(total>=k):
-                ans=m
-                e=m-1
+                e=m
             else:
                 s=m+1
-        return ans
+        return e
 
         
