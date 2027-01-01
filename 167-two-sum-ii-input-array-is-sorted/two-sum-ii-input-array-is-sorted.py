@@ -5,15 +5,12 @@ class Solution(object):
         :type target: int
         :rtype: List[int]
         """
-        i=0
-        j=len(numbers)-1
-        while(i<j):
-            if(numbers[i]+numbers[j]==target):
-                return[i+1,j+1]
-            elif(numbers[i]+numbers[j]>target):
-                j-=1
+        s=0
+        f=len(numbers)-1
+        while(s<f):
+            if(numbers[s]+numbers[f]==target):
+                return([s+1,f+1])
+            elif(numbers[s]+numbers[f]>target):
+                f-=1
             else:
-                i+=1
-        return []
-
-        
+                s+=1        
